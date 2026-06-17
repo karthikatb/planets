@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar System Planets</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #000814;
+            color: white;
+            padding: 20px;
+            margin: 0;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffd60a;
+            text-shadow: 0 0 10px #ffd60a;
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 90%;
+            margin: auto;
+            border-collapse: collapse;
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+        }
+
+        th, td {
+            border: 1px solid #415a77;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #14213d;
+            color: #ffd60a;
+        }
+
+        tr:nth-child(even) {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        tr:hover {
+            background-color: rgba(255, 214, 10, 0.2);
+        }
+
+        /* Small stars */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image:
+                radial-gradient(white 1px, transparent 1px),
+                radial-gradient(white 1px, transparent 1px),
+                radial-gradient(white 2px, transparent 2px);
+            background-size: 100px 100px, 150px 150px, 200px 200px;
+            background-position: 0 0, 50px 50px, 100px 100px;
+            opacity: 0.4;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🌌 Planets in Our Solar System 🌌</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Planet</th>
+                <th>Distance from Sun (Million km)</th>
+                <th>Diameter (km)</th>
+                <th>Number of Moons</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>Mercury</td><td>57.9</td><td>4,879</td><td>0</td></tr>
+            <tr><td>Venus</td><td>108.2</td><td>12,104</td><td>0</td></tr>
+            <tr><td>Earth</td><td>149.6</td><td>12,742</td><td>1</td></tr>
+            <tr><td>Mars</td><td>227.9</td><td>6,779</td><td>2</td></tr>
+            <tr><td>Jupiter</td><td>778.5</td><td>139,820</td><td>95</td></tr>
+            <tr><td>Saturn</td><td>1,433.5</td><td>116,460</td><td>146</td></tr>
+            <tr><td>Uranus</td><td>2,872.5</td><td>50,724</td><td>28</td></tr>
+            <tr><td>Neptune</td><td>4,495.1</td><td>49,244</td><td>16</td></tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
